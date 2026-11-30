@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>쥬빌리세라믹 · 공방 운영 대시보드</title>
+<meta name="description" content="부산 명지 쥬빌리세라믹 도자기 공방의 네이버 플레이스·인스타그램 운영 대시보드. 오늘 할 일, SEO 점검, 경쟁 공방 벤치마킹, 시즌 기획, AI 프롬프트와 원가 계산기." />
+<meta name="theme-color" content="#a95c3c" />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23a95c3c'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fdf6ee' font-family='sans-serif'%3E쥬%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">쥬</div>
+      <div class="brand-txt">
+        <h1>쥬빌리세라믹 <span>공방 운영 대시보드</span></h1>
+        <p class="sub">부산 강서구 명지국제8로 282 진우빌딩 3층 · 0507-1389-4150 · 주차는 건물 지하 1층(낭만노가리 옆 입구)</p>
+      </div>
+      <div class="head-right">
+        <p class="stamp"><span class="dot" aria-hidden="true"></span> 실데이터 조회 2026.11.30(월) 13:12 기준</p>
+        <div class="quick">
+          <a class="chip-link plc" href="https://m.place.naver.com/place/1675232810/home" target="_blank" rel="noopener">플레이스</a>
+          <a class="chip-link" href="https://m.booking.naver.com/booking/6/bizes/648740" target="_blank" rel="noopener">네이버 예약</a>
+          <a class="chip-link ins" href="https://www.instagram.com/j.ub_ceramic/" target="_blank" rel="noopener">인스타그램</a>
+          <a class="chip-link" href="https://open.kakao.com/o/sscVBZNd" target="_blank" rel="noopener">오픈카톡</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="대시보드 탭">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><span class="num">1</span>오늘 할 일 &amp; 진단</button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false"><span class="num">2</span>플레이스 SEO</button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false"><span class="num">3</span>경쟁 벤치마킹</button>
+      <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false"><span class="num">4</span>시즌·클래스 기획</button>
+      <button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false"><span class="num">5</span>AI 프롬프트·원가계산기</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ================= 1. 오늘 할 일 & 진단 ================= -->
+  <section class="panel active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+
+    <div class="card" style="background:linear-gradient(120deg,#fffaf3,#f6ebdd 78%);border-color:#e7d6bf;">
+      <div class="split" style="align-items:center;">
+        <div>
+          <p class="badge ok" style="margin-bottom:8px;">영업 중 · 19:00 종료</p>
+          <h2 style="font-size:22px;">2026년 11월 30일 월요일</h2>
+          <p style="color:var(--ink-2);font-size:13.5px;margin-top:6px;">
+            오늘 예약 페이지에서 날짜 선택이 가능한 상품: <strong>캐릭터 괄사 3종 set</strong>, <strong>생일 접시 + 미니 케이크</strong>.
+            물레 원데이클래스는 오늘 선택 불가(휴무일 매주 일요일)였고, 괄사 상품은 <strong>12/5 마감</strong>으로 표시돼 있어요.
+          </p>
+        </div>
+        <div class="card flat" style="box-shadow:none;">
+          <h3 style="font-size:13.5px;">오늘 먼저 볼 것 3가지</h3>
+          <ul class="bullets" style="margin-top:8px;">
+            <li><strong>미답변 리뷰 9건</strong> — 그중 10/27·10/21 두 건이 한 달째 그대로</li>
+            <li><strong>소식 마지막 글이 2024.09.05</strong> — 12/31까지인 키링 이벤트를 알릴 글이 없어요</li>
+            <li><strong>인스타 최근 업로드 11/11</strong> — 19일 공백</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>핵심 KPI</h2>
+      <span class="hint">네이버 플레이스·예약·인스타그램에서 직접 확인한 값 (2026.11.30 13:12)</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="grid g-kpi">
+      <div class="card kpi good">
+        <p class="k-label">플레이스 전체 리뷰</p>
+        <p class="k-value">37<small>건</small></p>
+        <p class="k-note">방문자 12 + 블로그 24 + 키워드·별점 1 · 동네 검색 1위</p>
+      </div>
+      <div class="card kpi warn">
+        <p class="k-label">미답변 방문자 리뷰</p>
+        <p class="k-value">9<small>/ 12건</small></p>
+        <p class="k-note">최근 답글은 10/25 1건뿐 · 2022년 3월 이후 거의 비어 있음</p>
+      </div>
+      <div class="card kpi good">
+        <p class="k-label">네이버 예약 평점</p>
+        <p class="k-value">5.0<small>/ 5</small></p>
+        <p class="k-note">예약 리뷰 8건 · 바로확정 상품 7종 운영</p>
+      </div>
+      <div class="card kpi">
+        <p class="k-label">인스타 팔로워</p>
+        <p class="k-value">1,358<small>명</small></p>
+        <p class="k-note">최근 게시물 11/11 · 19일 업로드 없음</p>
+      </div>
+      <div class="card kpi">
+        <p class="k-label">소식 마지막 게시</p>
+        <p class="k-value">2024.09<small>.05</small></p>
+        <p class="k-note">약 2년 3개월 공백 · 공지글은 미설정</p>
+      </div>
+      <div class="card kpi">
+        <p class="k-label">업체 등록 사진</p>
+        <p class="k-value">20<small>장</small></p>
+        <p class="k-note">클립 1개 · 나머지는 방문자 리뷰 사진</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>오늘 할 일</h2>
+      <span class="hint">체크 상태는 이 브라우저에 저장돼요</span>
+      <span class="rule"></span>
+    </div>
+
+    <ul class="todo" id="todoList">
+      <li data-key="todo-review">
+        <input type="checkbox" id="c1" aria-label="리뷰 답글 완료 표시" />
+        <div>
+          <p class="t-main">미답변 리뷰 최신 2건에 답글 달기</p>
+          <p class="t-sub">Lalaland9(10/27)·엄마의작업실(10/21). 플레이스 리뷰 탭에서 '답글' 버튼이 붙은 리뷰가 아직 답이 없는 리뷰예요. 템플릿은 2번 탭에 있어요.</p>
+        </div>
+        <div class="t-right"><span class="badge bad">긴급</span><a class="btn ghost sm" href="https://m.place.naver.com/place/1675232810/review/visitor" target="_blank" rel="noopener">리뷰 열기</a></div>
+      </li>
+      <li data-key="todo-notice">
+        <input type="checkbox" id="c2" aria-label="공지글 설정 완료 표시" />
+        <div>
+          <p class="t-main">플레이스 공지글 설정하기</p>
+          <p class="t-sub">지금은 공지글이 없는 상태('공지글 설정하는 법' 안내가 노출). 12/31 사진리뷰 키링 이벤트를 공지로 고정하면 방문 전환에 바로 도움이 돼요.</p>
+        </div>
+        <div class="t-right"><span class="badge warn">오늘</span></div>
+      </li>
+      <li data-key="todo-feed">
+        <input type="checkbox" id="c3" aria-label="소식 작성 완료 표시" />
+        <div>
+          <p class="t-main">플레이스 소식 1건 쓰기 (키링 이벤트 재안내)</p>
+          <p class="t-sub">마지막 소식이 2024.09.05예요. 12/31 종료 전에 '사진 리뷰 남기면 2만원상당 키링 제작 무료'를 다시 알려야 해요.</p>
+        </div>
+        <div class="t-right"><span class="badge warn">오늘</span></div>
+      </li>
+      <li data-key="todo-insta">
+        <input type="checkbox" id="c4" aria-label="인스타 업로드 완료 표시" />
+        <div>
+          <p class="t-main">인스타그램 업로드 (19일 공백 끊기)</p>
+          <p class="t-sub">팔로워 1,358명이 그대로 있는데 11/11 이후 새 게시물이 없어요. 5번 탭 프롬프트로 캡션·릴스 대본을 바로 만들 수 있어요.</p>
+        </div>
+        <div class="t-right"><span class="badge warn">오늘</span></div>
+      </li>
+      <li data-key="todo-gwalsa">
+        <input type="checkbox" id="c5" aria-label="괄사 홍보 완료 표시" />
+        <div>
+          <p class="t-main">캐릭터 괄사 3종 set 마감(12/5) 전 홍보</p>
+          <p class="t-sub">정가 120,000원 → 25% 할인 90,000원(키링 옵션 20,000→15,000원). 예약 달력에 12/5 '마감'으로 표시돼 있었어요. 연말 선물 수요에 맞는 상품이에요.</p>
+        </div>
+        <div class="t-right"><span class="badge info">12/5 전</span></div>
+      </li>
+      <li data-key="todo-event">
+        <input type="checkbox" id="c6" aria-label="예약 혜택 연장 결정 표시" />
+        <div>
+          <p class="t-main">N예약혜택(키링) 12/31 종료 후 계획 정하기</p>
+          <p class="t-sub">2026.10.20~12.31 사진리뷰 시 키링 무료. 1월 이후 이어갈지, 다른 리뷰 혜택으로 바꿀지 정해두면 소식·공지에 함께 쓸 수 있어요.</p>
+        </div>
+        <div class="t-right"><span class="badge mute">12월 중</span></div>
+      </li>
+      <li data-key="todo-coupon">
+        <input type="checkbox" id="c7" aria-label="쿠폰 이벤트 참여 여부 확인 표시" />
+        <div>
+          <p class="t-main">N예약 할인 쿠폰 이벤트 참여 여부 확인</p>
+          <p class="t-sub">오늘 플레이스에 '쿠폰 비용은 네이버가 지원해요 / 참여를 원하지 않으시면 미참여 신청' 안내 팝업이 떠 있었어요. 예약 페이지에는 70,000원 이상 결제 시 10,000원 쿠폰할인이 걸려 있어요. 참여 상태는 직접 확인이 필요해요.</p>
+        </div>
+        <div class="t-right"><span class="badge warn">확인</span></div>
+      </li>
+      <li data-key="todo-booking">
+        <input type="checkbox" id="c8" aria-label="오늘 예약 확인 표시" />
+        <div>
+          <p class="t-main">오늘 예약·문의 확인 (사장님센터)</p>
+          <p class="t-sub">사장님센터(biz.naver.com)는 이 환경에서 접속이 막혀 있어 예약 내역을 직접 확인하지 못했어요. 오늘 수업 전에 예약관리 화면에서 확인해 주세요.</p>
+        </div>
+        <div class="t-right"><span class="badge mute">직접 확인</span></div>
+      </li>
+    </ul>
+
+    <div class="section-head">
+      <h2>진단 요약</h2>
+      <span class="hint">조회한 값 기준으로 정리한 강점과 보완점</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="split">
+      <div class="card">
+        <h3><span class="badge ok" style="margin-right:6px;">강점</span> 이미 갖춰진 것</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>리뷰 37건</strong> — '명지 도자기 공방' 검색에서 플레이스 목록 1번째. 호호 흙 작업실(1건), 꿈그릇(3건), 세라툴즈(3건), 가마산스튜디오(14건)보다 압도적으로 많아요.</li>
+          <li><strong>예약 상품 7종 + 바로확정</strong> — 접시·오브제·보울·컵·괄사·생일접시·물레까지 폭이 넓고, 최대 5% 적립과 10,000원 쿠폰까지 걸려 있어요.</li>
+          <li><strong>예약 평점 5.0(8건)</strong> — 실제 예약 손님이 남긴 별점이 만점이에요.</li>
+          <li><strong>키즈 특화 포지션</strong> — 대표 키워드 5개가 모두 키즈·아이 체험 중심이고, 인스타 바이오도 '원데이 키즈 클래스 / 키즈단체수업 / 키즈정규'예요.</li>
+          <li><strong>주차·제로페이</strong> — 진우빌딩 지하 1층 주차 안내까지 플레이스에 적혀 있어 차로 오는 가족 손님에게 유리해요.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="badge bad" style="margin-right:6px;">보완</span> 지금 새고 있는 것</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>리뷰 답글 9건 미답변</strong> — 10/27·10/21 리뷰가 한 달 넘게 답이 없어요. 리뷰가 많은 만큼 답글도 '관리되고 있다'는 신호예요.</li>
+          <li><strong>소식 2년 3개월 공백 + 공지글 없음</strong> — 지금 걸려 있는 이벤트를 알릴 자리가 비어 있어요.</li>
+          <li><strong>인스타 19일 공백</strong> — 팔로워 1,358명 대비 최근 업로드가 11/11에서 멈춰 있어요.</li>
+          <li><strong>커플·데이트 수요 미커버</strong> — '명지 커플 데이트' 검색 결과에 전혀 나오지 않아요(원더스페이스·마사지·맛집이 점유).</li>
+          <li><strong>'부산 도자기 원데이클래스' 체험상품 미등록</strong> — 네이버가 새로 노출하는 프로그램 안내 영역에 우리 상품이 없어요.</li>
+          <li><strong>업체 사진 20장</strong> — 경쟁 4곳과 비교해도 적은 편은 아니지만, 클래스별 사진을 상품에 붙이면 전환에 더 유리해요.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>매주 반복할 루틴</h2>
+      <span class="hint">한 번에 몰아 하지 않도록 요일을 나눠 봤어요</span>
+      <span class="rule"></span>
+    </div>
+    <div class="grid g-3">
+      <div class="card tight"><h3>월요일 · 리뷰 정리</h3><p class="lead" style="margin-top:6px;">지난주 리뷰 답글 달기 → 미답변 0건 만들기. 답글에 다음 클래스 안내와 키링 이벤트를 한 줄씩 넣기.</p></div>
+      <div class="card tight"><h3>수요일 · 소식·공지</h3><p class="lead" style="margin-top:6px;">플레이스 소식 1건(그 주 예약 가능한 시간·남은 자리) + 공지글은 이벤트 종료일까지 고정.</p></div>
+      <div class="card tight"><h3>금요일 · 인스타</h3><p class="lead" style="margin-top:6px;">릴스 1개 + 피드 1개. 주말 예약을 노리고 목요일 저녁에 올리는 편이 반응이 좋아요.</p></div>
+    </div>
+
+  </section>
+
+  <!-- ================= 2. 플레이스 SEO ================= -->
+  <section class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+
+    <div class="section-head">
+      <h2>대표 키워드 실제 노출 점검</h2>
+      <span class="hint">2026.11.30 네이버 모바일 검색에서 직접 검색한 결과</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th style="width:190px;">키워드</th><th>실제 검색 결과</th><th style="width:92px;">상태</th><th style="width:230px;">할 일</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>명지 도자기 공방</strong></td>
+            <td>플레이스 목록 <strong>1번째</strong>에 '쥬빌리세라믹 · 리뷰 37'로 노출. 이어 호호 흙 작업실(1), 꿈그릇(3), 세라툴즈(3), 가마산스튜디오(14) 순.</td>
+            <td><span class="badge ok">1위</span></td>
+            <td>지금 순위를 지키는 게 목표. 리뷰 답글·소식이 순위 유지에 도움이 돼요.</td>
+          </tr>
+          <tr>
+            <td><strong>부산 도자기 원데이클래스</strong></td>
+            <td>네이버 '프로그램 안내' 영역에 38,000~100,000원 상품 5개가 노출되지만 <strong>우리 상품 없음</strong>. 블로그 영역 상위는 예기·영오크래프트·흙이야기·효세라믹·채움·준요·수수세라믹.</td>
+            <td><span class="badge bad">미노출</span></td>
+            <td>체험 상품 등록 + '부산 원데이클래스' 문구를 소개·소식에 반복 노출.</td>
+          </tr>
+          <tr>
+            <td><strong>명지 커플 데이트</strong></td>
+            <td>원더스페이스(실내 테마파크), 마사지숍, 맛집, 만화카페가 상위. <strong>도자기 공방은 한 곳도 없음</strong>.</td>
+            <td><span class="badge bad">미노출</span></td>
+            <td>비어 있는 키워드예요. '명지 데이트'·'커플 원데이' 콘텐츠를 새로 만들면 경쟁 없이 들어갈 수 있어요.</td>
+          </tr>
+          <tr>
+            <td><strong>부산 키즈 원데이클래스</strong> (대표 키워드 기준)</td>
+            <td>대표 키워드 5개가 '부산키즈체험·부산아이체험' 등 키즈 중심이라 관련 검색에 잘 걸리는 구조예요.</td>
+            <td><span class="badge ok">정합</span></td>
+            <td>키즈 콘텐츠는 계속 강화하되 커플·성인 수요도 한 축 더하기.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:10px;"><strong>읽는 법</strong> 네이버 검색 결과는 접속 위치·로그인 상태에 따라 달라져요. 위 결과는 2026.11.30 13:2x에 이 브라우저에서 검색한 화면 기준이고, 순위는 계속 바뀔 수 있어요.</p>
+
+    <div class="section-head">
+      <h2>플레이스에 등록된 문구</h2>
+      <span class="hint">정보 탭에서 확인한 현재 값</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="split">
+      <div class="card">
+        <h3>대표 키워드 5개</h3>
+        <div class="form-row" style="margin-top:10px;">
+          <span class="badge info">부산키즈체험</span>
+          <span class="badge info">부산도자기공방</span>
+          <span class="badge info">부산아이체험</span>
+          <span class="badge info">부산도자기클래스</span>
+          <span class="badge info">명지도자기공방</span>
+        </div>
+        <p class="lead" style="margin-top:12px;">추가로 노려볼 만한 키워드 (지금 비어 있는 자리)</p>
+        <div class="form-row" style="margin-top:8px;">
+          <span class="badge mute">부산원데이클래스</span>
+          <span class="badge mute">명지데이트</span>
+          <span class="badge mute">명지커플</span>
+          <span class="badge mute">강서구도자기</span>
+          <span class="badge mute">부산실내데이트</span>
+          <span class="badge mute">키즈도자기</span>
+        </div>
+        <p class="note" style="margin-top:12px;">대표 키워드는 5개까지 등록되는 구조라, 지금 5개를 유지하면서 <strong>소개문과 소식 글에</strong> 위 문구를 자연스럽게 넣는 방법이 현실적이에요.</p>
+      </div>
+      <div class="card">
+        <h3>소개문 현재 값</h3>
+        <p style="margin-top:8px;padding:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:var(--ink-2);">
+          명지도자기공방/ 부산도자기공방 / 부산이색체험 / 강서구도자기체험 / 명지단체클래스 Insta : j.ub_ceramic
+        </p>
+        <h3 style="margin-top:16px;font-size:13.5px;">이렇게 바꿔보면</h3>
+        <p class="note" style="margin-top:8px;">명지도자기공방 · 부산도자기공방 · 강서구도자기체험 · 부산키즈원데이클래스 · 명지커플데이트 · 명지단체클래스 ｜ 접시 60,000 / 보울·컵 70,000 / 물레 80,000 · 주차 가능 ｜ 예약은 네이버 예약으로</p>
+        <p class="lead" style="margin-top:8px;">가격과 '주차 가능', '예약'을 소개문에 넣으면 검색 유입 후 이탈이 줄어요. (실제 수정은 사장님 계정에서)</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>소식 · 공지 · 쿠폰 · 리뷰이벤트 현황</h2>
+      <span class="rule"></span>
+    </div>
+
+    <div class="grid g-4">
+      <div class="card tight">
+        <div class="form-row"><h3>소식</h3><span class="badge bad">정지</span></div>
+        <p class="lead" style="margin-top:6px;">게시글 1건 · 최신 '알림 키즈 정규클래스 안내' 2024.09.05</p>
+        <p class="lead" style="margin-top:6px;">→ 주 1회, 그 주 수업 가능 시간과 남은 자리 중심으로 쓰면 관리가 쉬워요.</p>
+      </div>
+      <div class="card tight">
+        <div class="form-row"><h3>공지글</h3><span class="badge bad">없음</span></div>
+        <p class="lead" style="margin-top:6px;">'공지글 설정하는 법' 안내가 노출되는 상태</p>
+        <p class="lead" style="margin-top:6px;">→ 12/31 키링 이벤트를 공지로 고정. 종료 후엔 새 이벤트로 교체.</p>
+      </div>
+      <div class="card tight">
+        <div class="form-row"><h3>쿠폰</h3><span class="badge ok">진행</span></div>
+        <p class="lead" style="margin-top:6px;">예약 결제 70,000원 이상 시 10,000원 할인 (네이버 지원)</p>
+        <p class="lead" style="margin-top:6px;">→ 보울·컵·물레·괄사·생일 클래스가 모두 해당돼요. 소식에 이 문장을 그대로 쓰기.</p>
+      </div>
+      <div class="card tight">
+        <div class="form-row"><h3>리뷰이벤트</h3><span class="badge warn">12/31 종료</span></div>
+        <p class="lead" style="margin-top:6px;">N예약혜택 · 사진리뷰 작성 시 2만원상당 키링 제작 무료 (2026.10.20~12.31)</p>
+        <p class="lead" style="margin-top:6px;">→ 종료 2주 전부터 '마지막 기회'로 3번 알리면 리뷰가 몰려요.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>방문자 리뷰 답글 템플릿</h2>
+      <span class="hint">이름만 바꿔 붙여 넣으세요 · 복사 버튼으로 바로 복사</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="tpl" id="reviewTemplates">
+      <div class="tpl-item">
+        <div class="tpl-head"><span class="tpl-title">① 키즈 클래스 후기용</span><span class="badge info">아이 동반</span></div>
+        <div class="tpl-body">
+          <textarea aria-label="키즈 클래스 후기용 답글">안녕하세요, {닉네임}님 :) 쥬빌리세라믹입니다.
+아이와 함께 만든 그릇이 오래 기억에 남으셨다니 저도 정말 기쁘네요. 손끝으로 흙을 느끼는 시간이 아이에게 좋은 경험이 되었길 바라요.
+작품은 약 5~6주 뒤에 완성되어 방문 수령 또는 배송으로 받아보실 수 있어요. 완성되면 문자로 안내드릴게요.
+다음에 또 다른 그릇에 도전해보고 싶으시면 언제든 편하게 예약해 주세요. 감사합니다!</textarea>
+          <div class="form-row"><button class="btn sm copy-btn" type="button">복사하기</button><span class="lead">닉네임만 바꿔서 사용</span></div>
+        </div>
+      </div>
+      <div class="tpl-item">
+        <div class="tpl-head"><span class="tpl-title">② 사진 리뷰 · 이벤트 안내용</span><span class="badge warn">12/31까지</span></div>
+        <div class="tpl-body">
+          <textarea aria-label="사진 리뷰·이벤트 안내용 답글">안녕하세요, {닉네임}님 :) 예쁜 사진까지 남겨주셔서 감사해요.
+지금 쥬빌리세라믹은 12월 31일까지 사진 리뷰를 남겨주신 분께 2만원 상당의 키링 만들기를 무료로 드리고 있어요. 아직 안 받으셨다면 다음 방문 때 말씀해 주세요 :)
+남겨주신 후기는 저희에게 큰 힘이 됩니다. 또 뵙길 바랄게요. 감사합니다!</textarea>
+          <div class="form-row"><button class="btn sm copy-btn" type="button">복사하기</button></div>
+        </div>
+      </div>
+      <div class="tpl-item">
+        <div class="tpl-head"><span class="tpl-title">③ 오래 방치된 리뷰용 (정중한 사과 포함)</span><span class="badge mute">10월 이전 리뷰</span></div>
+        <div class="tpl-body">
+          <textarea aria-label="오래된 리뷰용 답글">안녕하세요, {닉네임}님. 쥬빌리세라믹입니다.
+소중한 후기를 남겨주셨는데 답이 너무 늦었습니다. 늦게나마 감사 인사를 드리고 싶어 이렇게 남겨요.
+남겨주신 말씀은 작업과 응대에 반영하고 있습니다. 혹시 작품에 불편한 점이 있으셨다면 언제든 공방으로 연락 주세요. 정성껏 도와드릴게요.
+다음에 더 좋은 시간으로 모실 수 있도록 노력하겠습니다. 감사합니다.</textarea>
+          <div class="form-row"><button class="btn sm copy-btn" type="button">복사하기</button></div>
+        </div>
+      </div>
+      <div class="tpl-item">
+        <div class="tpl-head"><span class="tpl-title">④ 커플·데이트 · 성인 손님용</span><span class="badge info">성인</span></div>
+        <div class="tpl-body">
+          <textarea aria-label="커플·성인 손님용 답글">안녕하세요, {닉네임}님 :) 둘이 함께 만든 접시라 더 특별하게 기억되셨겠어요.
+쥬빌리세라믹은 접시(60,000원)·보울·컵(70,000원)·물레(80,000원) 클래스를 운영하고, 매주 일요일은 쉬어요. 재료비와 소성비가 모두 포함된 가격이에요.
+다음엔 물레 클래스도 도전해보시면 색다른 재미가 있을 거예요. 감사합니다!</textarea>
+          <div class="form-row"><button class="btn sm copy-btn" type="button">복사하기</button></div>
+        </div>
+      </div>
+      <div class="tpl-item">
+        <div class="tpl-head"><span class="tpl-title">⑤ 단체·출강 문의가 붙은 리뷰용</span><span class="badge info">단체</span></div>
+        <div class="tpl-body">
+          <textarea aria-label="단체·출강 문의용 답글">안녕하세요, {닉네임}님 :) 단체 수업을 즐겁게 마치셨다니 다행이에요.
+쥬빌리세라믹은 유치원·학교·기관 단체 수업과 출강도 진행하고 있어요. 인원과 날짜에 맞춰 프로그램을 짜드리니 오픈카톡이나 전화(0507-1389-4150)로 편하게 문의 주세요.
+다음 모임도 즐거운 시간으로 준비하겠습니다. 감사합니다!</textarea>
+          <div class="form-row"><button class="btn sm copy-btn" type="button">복사하기</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>답글 쓸 때 지킬 것</h2>
+      <span class="rule"></span>
+    </div>
+    <div class="card">
+      <ul class="bullets">
+        <li><strong>1주 안에</strong> — 지금처럼 몇 달씩 밀리면 답글을 써도 늦은 인상이 남아요.</li>
+        <li><strong>닉네임 + 구체적인 내용</strong> 한 가지를 반드시 언급(예: '아이가 만든 접시').</li>
+        <li><strong>가격·휴무일</strong>을 답글에 자연스럽게 넣으면 다음 예약으로 이어져요.</li>
+        <li><strong>이벤트 안내는 1회만</strong> — 모든 답글에 넣으면 광고처럼 보여요.</li>
+        <li>별점이 낮은 리뷰에는 <strong>변명 대신 사과와 해결책</strong>, 그리고 다시 모시겠다는 문장으로 마무리.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- ================= 3. 경쟁 벤치마킹 ================= -->
+  <section class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+
+    <div class="section-head">
+      <h2>명지·부산 인근 도자기 공방 비교</h2>
+      <span class="hint">네이버 플레이스·네이버 예약 직접 조회 (2026.11.30)</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>공방</th><th class="num">리뷰</th><th>예약·채널</th><th>클래스 가격 (확인된 값)</th><th>특징</th></tr>
+        </thead>
+        <tbody>
+          <tr class="ours">
+            <td>쥬빌리세라믹<br><span style="font-weight:400;color:var(--ink-2);font-size:12px;">명지국제8로 282</span></td>
+            <td class="num">37</td>
+            <td>네이버 예약 7종<br>인스타·오픈카톡</td>
+            <td>접시 60,000 · 오브제 60,000<br>보울 70,000 · 컵 70,000<br>물레 80,000<br>괄사 3종 120,000→90,000<br>생일접시 90,000→72,000</td>
+            <td>리뷰 동네 1위 · 평점 5.0 · 키즈 특화 · 주차</td>
+          </tr>
+          <tr>
+            <td>가마산스튜디오<br><span style="font-weight:400;color:var(--ink-2);font-size:12px;">명지국제2로28번길 34</span></td>
+            <td class="num">14</td>
+            <td>네이버 예약 4종<br>스마트스토어·블로그·인스타</td>
+            <td>물레 90분 75,000 (키즈 60분 60,000)<br>핸드빌딩 90분 70,000 (키즈 55,000)<br>키링 90분 55,000<br>펫 도장 60분 70,000</td>
+            <td>키즈 가격 별도 표기 · 가격표 이미지 · 월휴무 · 반려동물 동반</td>
+          </tr>
+          <tr>
+            <td>나비온공방<br><span style="font-weight:400;color:var(--ink-2);font-size:12px;">명지국제2로28번길 23</span></td>
+            <td class="num">14</td>
+            <td>자체 홈페이지(navion.site)<br>인스타</td>
+            <td>원데이 1인 50,000원대<br>(블로그 후기 기준)</td>
+            <td>도자기+목공+염색+바리스타 복합 · 주차 240대 무료 · 월휴무</td>
+          </tr>
+          <tr>
+            <td>꿈그릇<br><span style="font-weight:400;color:var(--ink-2);font-size:12px;">명지오션시티7로 23-1</span></td>
+            <td class="num">3</td>
+            <td>스마트스토어<br>블로그(2026.3·6·8월 게시)</td>
+            <td>플레이스에 가격 표기 없음</td>
+            <td>해시태그 SEO 적극(#명지도자기공방 #명지데이트 #부산원데이클래스) · 토우·머그 판매 병행</td>
+          </tr>
+          <tr>
+            <td>호호 흙 작업실<br><span style="font-weight:400;color:var(--ink-2);font-size:12px;">명지국제6로 21</span></td>
+            <td class="num">1</td>
+            <td>예약 없음</td>
+            <td>플레이스에 가격 표기 없음</td>
+            <td>주차 · 일요일 휴무 · 리뷰·예약 인프라 거의 없음</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note" style="margin-top:10px;"><strong>가격 기준 참고</strong> 부산 도자기 원데이클래스 127개를 모은 TooDoo 집계(2026.11.30)에서 1인 가격 중간값은 50,000원, 중간 50% 구간은 45,000~70,000원이었어요. 우리 접시 60,000원은 그 안에, 보울·컵 70,000원은 상단, 물레 80,000원은 상단을 넘는 프리미엄 구간이에요.</p>
+
+    <div class="section-head">
+      <h2>공방별로 배울 점</h2>
+      <span class="rule"></span>
+    </div>
+
+    <div class="grid g-2">
+      <div class="card">
+        <div class="form-row"><h3>가마산스튜디오</h3><span class="badge warn">가장 가까운 경쟁</span></div>
+        <p class="lead" style="margin-top:6px;">리뷰 14건 · 예약 4종 · 월요일 휴무. 물레 75,000 / 핸드빌딩 70,000 / 키링 55,000 / 펫 70,000에 <strong>키즈는 60분으로 줄여 5,000~15,000원 낮춘 가격</strong>을 함께 적어뒀어요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>가져올 것</strong> — 성인가/키즈가를 나눠 표기하는 방식. 우리도 '키즈 60분' 옵션을 만들면 가격 저항이 줄어요.</li>
+          <li><strong>가져올 것</strong> — 가격표를 정리된 이미지 한 장으로 올려두는 것. 지금 우리는 4개 클래스만 표로 노출돼요.</li>
+          <li><strong>우리 우위</strong> — 리뷰 37 vs 14, 예약 상품 7종 vs 4종, 평점 5.0.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="form-row"><h3>나비온공방</h3><span class="badge info">복합 체험</span></div>
+        <p class="lead" style="margin-top:6px;">도자기 + 목공 + 염색 + 바리스타를 한 공간에서. 자체 홈페이지와 '주차 240대 무료'를 앞세워 단체·가족 손님을 잡아요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>가져올 것</strong> — '주차 무료/가능'을 소개 첫 줄에 쓰기. 우리는 지하 1층 주차가 되는데 플레이스 편의 항목에만 있어요.</li>
+          <li><strong>가져올 것</strong> — 단체·기관 문의 전용 안내 문구(인원·소요시간·이동 출강 여부)를 소식으로 고정.</li>
+          <li><strong>우리 우위</strong> — 도자기 전문성과 키즈 정규·단체 경험, 예약 시스템 연동.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="form-row"><h3>꿈그릇</h3><span class="badge info">콘텐츠형</span></div>
+        <p class="lead" style="margin-top:6px;">리뷰는 3건뿐이지만 블로그를 2026년 3·6·8월에도 꾸준히 올리고, 게시글마다 <strong>#명지도자기공방 #명지데이트 #부산원데이클래스 #부산데이트코스</strong> 해시태그를 20개 가까이 붙여요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>가져올 것</strong> — 해시태그를 지역·상황·대상별로 묶어서 매번 같은 세트를 쓰는 방식.</li>
+          <li><strong>가져올 것</strong> — 판매 상품(머그·토우)과 체험을 한 글에서 함께 소개해 검색 유입을 넓히기.</li>
+          <li><strong>우리 우위</strong> — 리뷰 37건의 실제 후기 자산. 블로그만 채우면 검색 점유가 빠르게 올라요.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="form-row"><h3>호호 흙 작업실</h3><span class="badge mute">비교 기준</span></div>
+        <p class="lead" style="margin-top:6px;">리뷰 1건, 예약 기능 없음, 가격 미표기. 같은 동네에서 '플레이스만 열어둔' 상태예요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>시사점</strong> — 이 상태로도 손님이 오는 동네예요. 우리는 예약·리뷰·이벤트까지 갖춰져 있으니 <strong>노출만 늘리면 바로 차이</strong>가 나요.</li>
+          <li><strong>주의</strong> — 신규 공방이 가격을 낮게 열 가능성. 우리는 리뷰와 키즈 커리큘럼으로 방어.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>부산 전체 검색에서 보이는 체급 차이</h2>
+      <span class="hint">'부산 도자기 원데이클래스' 검색 상위에 나온 공방</span>
+      <span class="rule"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>공방</th><th>지역</th><th class="num">리뷰</th><th>검색에서 보이는 특징</th></tr></thead>
+        <tbody>
+          <tr><td>수은화가</td><td>기장</td><td class="num">632</td><td>성인 90분 + 4~13세 키즈 60분, 색소지·물레·페인팅 선택</td></tr>
+          <tr><td>영오크래프트</td><td>금정 장전</td><td class="num">139</td><td>한 팀씩만 진행하는 프라이빗 클래스</td></tr>
+          <tr><td>효세라믹</td><td>사하 다대포</td><td class="num">110</td><td>물레 중심, 어린이~성인 전 연령</td></tr>
+          <tr><td>도자공방 준요</td><td>남구 대연</td><td class="num">96</td><td>물레+핸드빌딩, 20~30대 커플 인기</td></tr>
+          <tr><td>채움 도자기공방</td><td>수영 망미</td><td class="num">33</td><td>키즈·맘앤키즈 원데이 병행</td></tr>
+          <tr class="ours"><td>쥬빌리세라믹</td><td>강서 명지</td><td class="num">37</td><td>리뷰 수는 중상위권. 부산 전체 키워드에서는 아직 상위에 없음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:10px;">명지·강서 안에서는 1위지만, <strong>'부산'이 붙는 키워드에서는 리뷰 100~600건대 공방들과 경쟁</strong>해야 해요. 그래서 부산 전체 키워드보다 <strong>'명지·강서·키즈·아이랑'</strong> 키워드에서 확실히 이기는 쪽이 효율적이에요.</p>
+
+  </section>
+
+  <!-- ================= 4. 시즌·클래스 기획 ================= -->
+  <section class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4">
+
+    <div class="section-head">
+      <h2>시즌 캘린더</h2>
+      <span class="hint">지금 운영 중인 상품만으로 짜는 기획이라 바로 실행할 수 있어요</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="grid g-2">
+
+      <div class="card season now">
+        <p class="s-when">지금 · 12월 (D-1 ~ 12/31)</p>
+        <h3>크리스마스 &amp; 연말 선물 클래스</h3>
+        <p class="lead" style="margin-top:6px;">올해 마지막 달. 선물용 수요가 가장 큰 시기예요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>캐릭터 괄사 3종 set</strong> 90,000원(25% 할인, 12/5 마감) — '올해 마지막 할인' 문구로 마감 전 밀기</li>
+          <li><strong>생일 접시 + 미니 케이크 오브제</strong> 72,000원(20% 할인) — 12월 생일·연말 기념으로</li>
+          <li><strong>보울·머그 클래스</strong> 70,000원 — '연말 모임 선물, 직접 만든 그릇'</li>
+          <li>사진 리뷰 키링 이벤트는 <strong>12/31 종료</strong> — 12월 초·중·말 3회 공지</li>
+        </ul>
+        <div class="reel" style="margin-top:12px;">
+          <b>릴스 대본 · '3초에 잡는 연말 선물'</b>
+          <ol>
+            <li><b>0~3초</b> 완성된 괄사 3종을 손에 올리고 "연말 선물, 아직 안 샀다면?"</li>
+            <li><b>3~10초</b> 흙 반죽 → 캐릭터 얼굴 성형 → 손으로 다듬는 손끝 클로즈업</li>
+            <li><b>10~18초</b> 유약 바르는 컷 + 자막 "직접 만들면 25% 할인 90,000원"</li>
+            <li><b>18~26초</b> 포장된 완성품과 공방 전경, 자막 "12/5 마감 · 명지 쥬빌리세라믹"</li>
+            <li><b>캡션</b> 연말 선물은 직접 만드는 게 제일 특별해요. 캐릭터 괄사 3종 세트 25% 할인, 12월 5일까지예요. 명지국제8로 282 진우빌딩 3층 · 주차 가능 · 네이버 예약</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">1~2월</p>
+        <h3>겨울방학 키즈 클래스 · 새해 첫 그릇</h3>
+        <p class="lead" style="margin-top:6px;">아이가 집에 있는 방학이 키즈 클래스 성수기예요. 스타필드시티명지 문화센터에서도 겨울방학 도자기 특강(3주, 수강료 30,000 + 재료비 70,000)이 열려 있어 경쟁이 있는 시기예요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>키즈 정규·단체</strong> — 방학 4주 정규반, 형제 할인</li>
+          <li><strong>접시 클래스</strong> 60,000원 — '새해 첫 그릇 만들기'</li>
+          <li>문화센터 대비 <strong>소수 정원·1:1 지도</strong>를 강조점으로</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">2월 14일 전후</p>
+        <h3>발렌타인 · 커플 원데이</h3>
+        <p class="lead" style="margin-top:6px;">'명지 커플 데이트' 키워드가 지금 비어 있어요. 여기서 먼저 콘텐츠를 깔면 다음 시즌에 유리해요.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>접시 2개 커플 세트</strong> — 서로 이름 각인</li>
+          <li><strong>물레 체험</strong> 80,000원 — '둘이 함께 흙 만지기' (사진 잘 나오는 구도)</li>
+          <li>예약 시 '커플' 메모 남기면 초콜릿 서비스 같은 소소한 이벤트</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">3월 14일 · 4월</p>
+        <h3>화이트데이 · 봄 신학기</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>머그·컵 클래스</strong> 70,000원 — '매일 쓰는 컵에 이름 새기기'</li>
+          <li>신학기 <strong>어린이 정규반</strong> 모집 공고를 2월 말에 먼저 올리기</li>
+          <li>봄 소품(오브제 클래스 60,000원)으로 집들이 선물 수요</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">5월</p>
+        <h3>어린이날 · 어버이날 · 가정의 달</h3>
+        <p class="lead" style="margin-top:6px;">1년 중 가족 단위 예약이 가장 많이 몰리는 달이에요. 키즈 포지션과 가장 잘 맞는 시즌.</p>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>가족 손도장 접시</strong> — 아이 손·발 도장으로 가족 접시 (생일 접시 상품 응용)</li>
+          <li><strong>어버이날 효도 접시</strong> — 부모님께 직접 만든 접시</li>
+          <li>4월 중순부터 예약 오픈, '5월은 조기 마감' 안내</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">7~8월</p>
+        <h3>여름방학 · 실내 데이트</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li>폭염·장마 시즌 — <strong>'명지 실내 데이트'</strong> 키워드로 커플·가족 겨냥</li>
+          <li><strong>키즈 여름 정규반</strong> + 형제·친구 그룹 할인</li>
+          <li>시원한 공방 환경(에어컨·주차)을 사진으로 보여주기</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">9~10월</p>
+        <h3>추석 선물 · 할로윈 오브제</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>추석 선물 세트</strong> — 보울+스푼(70,000원) 2개 세트 구성</li>
+          <li><strong>할로윈 오브제</strong> — 오브제 클래스(60,000원)로 호박·유령 소품</li>
+          <li>10월 말 '연말 예약 오픈' 예고 소식</li>
+        </ul>
+      </div>
+
+      <div class="card season">
+        <p class="s-when">11~12월</p>
+        <h3>연말 모임 · 단체 워크숍</h3>
+        <ul class="bullets" style="margin-top:10px;">
+          <li>회사·모임 <strong>단체 클래스</strong> — 4명까지 한 타임, 인원 협의</li>
+          <li>'송년 모임 장소' 키워드로 소식 작성</li>
+          <li>단체 문의는 오픈카톡 링크를 소식마다 고정</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="section-head">
+      <h2>이번 주 인스타 콘텐츠 3개</h2>
+      <span class="hint">19일 공백을 끊는 최소 세트</span>
+      <span class="rule"></span>
+    </div>
+    <div class="grid g-3">
+      <div class="card tight">
+        <span class="badge info">릴스 1</span>
+        <h3 style="margin-top:8px;">"흙에서 그릇까지 30초"</h3>
+        <p class="lead" style="margin-top:6px;">반죽 → 성형 → 유약 → 완성품. 자막으로 단계 이름만. 마지막 컷에 가격·위치·예약 안내.</p>
+      </div>
+      <div class="card tight">
+        <span class="badge info">피드 1</span>
+        <h3 style="margin-top:8px;">"이번 주 예약 가능한 시간"</h3>
+        <p class="lead" style="margin-top:6px;">12월 캘린더 이미지 한 장 + 남은 자리 표시. 매주 같은 형식으로 올리면 단골이 습관처럼 확인해요.</p>
+      </div>
+      <div class="card tight">
+        <span class="badge info">피드 2</span>
+        <h3 style="margin-top:8px;">"아이가 만든 그릇, 6주 뒤"</h3>
+        <p class="lead" style="margin-top:6px;">수업 때 사진 + 완성품 사진을 나란히. 5~6주 걸린다는 사실을 알려주면 기대감이 생겨요.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================= 5. AI 프롬프트 · 원가계산기 ================= -->
+  <section class="panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5">
+
+    <div class="section-head">
+      <h2>AI 콘텐츠 프롬프트</h2>
+      <span class="hint">사진을 고르고 채널을 선택하면 프롬프트와 초안이 함께 나와요</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="split" style="align-items:start;">
+      <div class="card">
+        <label class="drop" id="dropZone">
+          <input type="file" id="photoInput" accept="image/*" />
+          <span class="thumb" id="photoThumb" aria-hidden="true">＋</span>
+          <span>
+            <span class="d-main" id="dropMain">완성 도자기 사진 선택</span>
+            <span class="d-sub" id="dropSub">클릭하거나 사진을 끌어다 놓으세요 · 미리보기만 하고 외부로 전송되지 않아요</span>
+          </span>
+        </label>
+
+        <div class="form-grid" style="margin-top:14px;">
+          <div class="field" style="grid-column:1 / -1;">
+            <label for="clsSelect">클래스</label>
+            <select id="clsSelect">
+              <option value="접시 클래스|60,000">접시 클래스 · 60,000원</option>
+              <option value="오브제 클래스|60,000">오브제 클래스 · 60,000원</option>
+              <option value="보울 클래스|70,000">보울 클래스 · 70,000원</option>
+              <option value="컵(머그) 클래스|70,000">컵(머그) 클래스 · 70,000원</option>
+              <option value="캐릭터 괄사 3종 set|90,000">캐릭터 괄사 3종 set · 25% 할인 90,000원</option>
+              <option value="생일 접시 + 미니 케이크 오브제|72,000">생일 접시 + 미니 케이크 · 20% 할인 72,000원</option>
+              <option value="물레 원데이클래스|80,000">물레 원데이클래스 · 80,000원</option>
+              <option value="키즈 정규·단체 클래스|">키즈 정규·단체 클래스 · 문의</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="toneSelect">말투</label>
+            <select id="toneSelect">
+              <option>따뜻하고 담백하게</option>
+              <option>밝고 발랄하게</option>
+              <option>차분하고 고급스럽게</option>
+              <option>짧고 정보 중심으로</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="chSelect">채널</label>
+            <select id="chSelect">
+              <option>플레이스 소식</option>
+              <option>인스타 피드 캡션</option>
+              <option>인스타 릴스 대본</option>
+              <option>카카오톡 단체 공지</option>
+            </select>
+          </div>
+          <div class="field" style="grid-column:1 / -1;">
+            <label for="extraInput">강조하고 싶은 한 줄 <span class="unit">(선택)</span></label>
+            <input type="text" id="extraInput" placeholder="예: 12월 5일까지만 25% 할인 / 아이 7세부터 참여 가능" />
+          </div>
+        </div>
+
+        <div class="form-row" style="margin-top:14px;">
+          <button class="btn clay" id="genBtn" type="button">프롬프트 만들기</button>
+          <button class="btn ghost sm" id="resetBtn" type="button">초기화</button>
+        </div>
+        <p class="note" style="margin-top:12px;">사진은 브라우저 안에서 미리보기만 해요. 만든 프롬프트와 사진을 함께 ChatGPT·Claude 같은 AI에 붙여 넣으면 사진에 맞는 문구를 다듬어 줘요.</p>
+      </div>
+
+      <div class="card">
+        <div class="tpl">
+          <div class="tpl-item">
+            <div class="tpl-head"><span class="tpl-title">① AI에 줄 프롬프트</span><span class="badge info">복사해서 사용</span></div>
+            <div class="tpl-body">
+              <textarea id="promptOut" aria-label="생성된 AI 프롬프트" placeholder="클래스를 고르고 '프롬프트 만들기'를 누르면 여기에 나와요."></textarea>
+              <div class="form-row"><button class="btn sm copy-btn" data-target="promptOut" type="button">프롬프트 복사</button></div>
+            </div>
+          </div>
+          <div class="tpl-item">
+            <div class="tpl-head"><span class="tpl-title">② 바로 쓸 수 있는 초안</span><span class="badge ok">추가 편집 없이 사용 가능</span></div>
+            <div class="tpl-body">
+              <textarea id="draftOut" aria-label="생성된 콘텐츠 초안" placeholder="초안이 여기에 나와요."></textarea>
+              <div class="form-row"><button class="btn sm copy-btn" data-target="draftOut" type="button">초안 복사</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>원가 계산기</h2>
+      <span class="hint">재료·공임·수수료를 넣으면 마진과 적정 수강료가 바로 나와요</span>
+      <span class="rule"></span>
+    </div>
+
+    <div class="split" style="align-items:start;">
+      <div class="card">
+        <div class="form-grid">
+          <div class="field" style="grid-column:1 / -1;">
+            <label for="costClass">기준 클래스 <span class="unit">(판매가 자동 입력)</span></label>
+            <select id="costClass">
+              <option value="60000">접시 클래스 · 60,000원</option>
+              <option value="60000">오브제 클래스 · 60,000원</option>
+              <option value="70000">보울 클래스 · 70,000원</option>
+              <option value="70000">컵(머그) 클래스 · 70,000원</option>
+              <option value="90000">캐릭터 괄사 3종 set · 90,000원</option>
+              <option value="72000">생일 접시 + 미니 케이크 · 72,000원</option>
+              <option value="80000">물레 원데이클래스 · 80,000원</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="clayPrice">점토 단가 <span class="unit">원/kg</span></label>
+            <input type="number" id="clayPrice" min="0" step="100" placeholder="예: 2,500" />
+          </div>
+          <div class="field">
+            <label for="clayUse">점토 사용량 <span class="unit">g</span></label>
+            <input type="number" id="clayUse" min="0" step="100" placeholder="예: 1,500" />
+          </div>
+          <div class="field">
+            <label for="glaze">유약·안료 <span class="unit">원</span></label>
+            <input type="number" id="glaze" min="0" step="500" placeholder="예: 1,500" />
+          </div>
+          <div class="field">
+            <label for="kiln">가마 소성비 <span class="unit">원/회</span></label>
+            <input type="number" id="kiln" min="0" step="500" placeholder="예: 4,000" />
+          </div>
+          <div class="field">
+            <label for="kilnCount">소성 횟수 <span class="unit">초벌·재벌</span></label>
+            <input type="number" id="kilnCount" min="0" max="4" step="1" value="2" />
+          </div>
+          <div class="field">
+            <label for="etc">부자재·포장 <span class="unit">원</span></label>
+            <input type="number" id="etc" min="0" step="500" placeholder="예: 1,000" />
+          </div>
+          <div class="field">
+            <label for="wage">시간당 공임 <span class="unit">원/시간</span></label>
+            <input type="number" id="wage" min="0" step="1000" placeholder="예: 30,000" />
+          </div>
+          <div class="field">
+            <label for="minutes">수업 시간 <span class="unit">분</span></label>
+            <input type="number" id="minutes" min="0" step="10" placeholder="예: 60" />
+          </div>
+          <div class="field">
+            <label for="price">판매가 <span class="unit">원</span></label>
+            <input type="number" id="price" min="0" step="1000" value="60000" />
+          </div>
+          <div class="field">
+            <label for="feeRate">예약 수수료율 <span class="unit">%</span></label>
+            <input type="number" id="feeRate" min="0" max="30" step="0.1" value="0" />
+          </div>
+          <div class="field">
+            <label for="target">목표 마진율 <span class="unit">%</span></label>
+            <input type="number" id="target" min="1" max="90" step="1" value="50" />
+          </div>
+        </div>
+        <div class="form-row" style="margin-top:14px;">
+          <button class="btn ghost sm" id="fillSample" type="button">예시 값 채우기</button>
+          <button class="btn ghost sm" id="clearCost" type="button">비우기</button>
+        </div>
+        <p class="note" style="margin-top:12px;"><strong>수수료율</strong>은 계약 조건에 따라 다르니 예약 채널의 실제 정산 비율을 확인해 넣으세요. 기본값 0%는 수수료를 빼지 않고 계산한다는 뜻이에요. '예시 값'은 계산 방법을 보여주기 위한 가정치이니 그대로 쓰지 마세요.</p>
+      </div>
+
+      <div class="card">
+        <div class="calc-out">
+          <div class="metric"><span class="m-label">재료비 (점토+유약+소성+부자재)</span><span class="m-value" id="mMat">0원</span></div>
+          <div class="metric"><span class="m-label">공임</span><span class="m-value" id="mLabor">0원</span></div>
+          <div class="metric"><span class="m-label">원가 합계</span><span class="m-value" id="mCost">0원</span></div>
+          <div class="metric"><span class="m-label">예약 수수료</span><span class="m-value" id="mFee">0원</span></div>
+          <div class="metric big pos"><span class="m-label">남는 금액 (판매가 − 원가 − 수수료)</span><span class="m-value" id="mMargin">0원</span></div>
+          <div class="metric"><span class="m-label">마진율</span><span class="m-value" id="mRate">0%</span></div>
+          <div class="metric"><span class="m-label">목표 마진율을 맞춘 적정 수강료</span><span class="m-value" id="mSuggest">0원</span></div>
+        </div>
+
+        <div style="margin-top:16px;">
+          <p class="lead" style="margin-bottom:8px;">판매가 구성</p>
+          <div class="bar" id="costBar">
+            <span style="width:0%;background:#c9a06f;" data-seg="mat"></span>
+            <span style="width:0%;background:#a95c3c;" data-seg="labor"></span>
+            <span style="width:0%;background:#8b9a7d;" data-seg="fee"></span>
+            <span style="width:0%;background:#e2d3bd;" data-seg="margin"></span>
+          </div>
+          <div class="legend">
+            <span><i style="background:#c9a06f;"></i>재료비</span>
+            <span><i style="background:#a95c3c;"></i>공임</span>
+            <span><i style="background:#8b9a7d;"></i>수수료</span>
+            <span><i style="background:#e2d3bd;"></i>남는 금액</span>
+          </div>
+        </div>
+
+        <div id="calcMsg" class="note" style="margin-top:16px;">값을 입력하면 계산돼요. 재료비·공임은 실제 구매 영수증 기준으로 넣는 게 가장 정확해요.</div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>가격 판단 참고</h2>
+      <span class="rule"></span>
+    </div>
+    <div class="card">
+      <ul class="bullets">
+        <li><strong>우리 현재가</strong> — 접시·오브제 60,000 / 보울·컵 70,000 / 물레 80,000 (재료비·후작업·가마 소성비 포함, 약 40~60분)</li>
+        <li><strong>부산 원데이 중간값 50,000원</strong>(45,000~70,000 구간) — 우리는 중상단. 1시간 기준 요금으로는 높은 편이지만, 완성품 수령까지 포함한 가격이에요.</li>
+        <li><strong>가마산스튜디오</strong> — 물레 75,000 / 핸드빌딩 70,000 / 키링 55,000 (90분 기준, 키즈는 60분에 5,000~15,000원 낮춤)</li>
+        <li>계산기에서 <strong>공임을 시간당 30,000원</strong>으로 잡으면 60분 수업의 공임은 30,000원이에요. 재료비가 10,000원 안팎이라면 원가 약 40,000원 → 60,000원 판매 시 마진 20,000원(33%) 수준이에요. 실제 숫자를 넣어 확인해 보세요.</li>
+      </ul>
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>데이터 출처 · 조회 시점</h4>
+        <ul style="list-style:none;">
+          <li>네이버 플레이스 (place/1675232810) 홈·정보·리뷰·사진·소식 탭</li>
+          <li>네이버 예약 (bizes/648740) 상품 7종·가격·수업 안내</li>
+          <li>인스타그램 @j.ub_ceramic 공개 프로필</li>
+          <li>네이버 모바일 검색 3개 키워드</li>
+          <li>경쟁 공방 4곳 플레이스·가격표</li>
+          <li>모두 2026.11.30 13:12~13:40 조회</li>
+        </ul>
+      </div>
+      <div>
+        <h4>확인하지 못한 것</h4>
+        <ul style="list-style:none;">
+          <li>인스타 게시물 수·릴스 수 — 로그인 없이는 표시되지 않음</li>
+          <li>오늘 예약 내역 — 사장님센터 접속 차단</li>
+          <li>주간 영업시간 표 — 홈 화면에서 '19:00 종료'만 확인</li>
+          <li>N예약 할인 쿠폰 이벤트 참여 상태 — 안내 팝업만 확인</li>
+        </ul>
+      </div>
+      <div>
+        <h4>이 대시보드에 대해</h4>
+        <ul style="list-style:none;">
+          <li>모든 수치는 위 조회 시점의 실제 화면 값이에요.</li>
+          <li>체크리스트 상태와 계산기 값은 이 브라우저에만 저장돼요.</li>
+          <li>사진은 서버로 전송되지 않고 미리보기만 해요.</li>
+          <li>플레이스·예약 시스템을 직접 수정하지는 않아요.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">쥬빌리세라믹 운영 대시보드 · 부산 강서구 명지국제8로 282 진우빌딩 3층 · 네이버 플레이스에서 언제든 최신 정보를 확인하세요.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
